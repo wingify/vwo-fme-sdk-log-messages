@@ -15,7 +15,7 @@
   "SETTINGS_UPDATED_WITH_FRESH_DATA": "Settings updated with latest settings fetched from the server",
   "SETTINGS_USING_CACHED_SETTINGS": "Serving settings from cache because alwaysUseCachedSettings is enabled in the init options",
   "CLIENT_INITIALIZED": "{brand} Client initialized",
-  "STORED_VARIATION_FOUND": "Variation {variationKey} found in storage for the user {userId} for the {experimentType} {ruleType}:{experimentKey}",
+  "STORED_VARIATION_FOUND": "Variation {variationKey} found in storage for the user {userId} for the {ruleType}:{experimentKey}",
   "DECISION_EXPIRED": "Stored decision expired for feature: {featureKey} and user: {userId}, re-evaluating.",
   "MEG_DECISION_EXPIRED": "Stored MEG decision expired for group: {groupId} and user: {userId}, re-evaluating.",
   "MEG_FEATURE_DECISION_EXPIRED": "Stored MEG decision expired for feature: {featureKey} and user: {userId}, re-evaluating.",
